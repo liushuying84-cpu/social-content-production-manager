@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Content Production Manager"
+  short_description: "Plan, create, publish, and review social content"
+  default_prompt: "Use $social-content-production-manager to build a platform-ready content calendar and produce the next batch of social assets."
