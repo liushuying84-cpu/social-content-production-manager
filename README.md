@@ -6,7 +6,7 @@ Reusable Codex skill for social media content operations: content calendars, pla
 
 ```bash
 python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo liushuying84-cpu/social-content-production-manager \
+  --repo CLSLkuajing/social-content-production-manager \
   --path social-content-production-manager
 ```
 
